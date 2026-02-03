@@ -8,3 +8,9 @@ How to Run this Swagger Application:
 mvnw clean install   
 
 2 - Find the HelloController & run.
+or use the comand
+./mvnw spring-boot:run
+
+
+Resulting Page:
+http://localhost:8090/swagger-ui/index.html
