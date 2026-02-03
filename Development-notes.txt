@@ -1,0 +1,10 @@
+Tasks:
+-Run basic Application
+-create Account Details endpoint
+-Configure CORS
+
+How to Run this Swagger Application:
+1 - Install Maven Dependencies
+mvnw clean install   
+
+2 - Find the HelloController & run.
