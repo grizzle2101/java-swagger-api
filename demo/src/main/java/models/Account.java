@@ -1,25 +1,48 @@
 package models;
 
 public class Account {
+
     private String accountNumber;
     private String ownerName;
-    private double balance;
-    private double firstLodgement;
-    private double secondLodgement;
+    private String iban;
+    private String address;
+    private String sortCode;
+    private double amountOwed;
 
     // Constructor
-    public Account(String accountNumber, String ownerName, double balance, double firstLodgement, double secondLodgement) {
+    public Account(String accountNumber, String ownerName, String iban, String sortCode, String address,
+            double amountOwed) {
+
         this.accountNumber = accountNumber;
         this.ownerName = ownerName;
-        this.balance = balance;
-        this.firstLodgement = firstLodgement;
-        this.secondLodgement = secondLodgement;
+        this.iban = iban;
+        this.sortCode = sortCode;
+        this.address = address;
+        this.amountOwed = amountOwed;
     }
 
     // Getters (Required for JSON conversion)
-    public String getAccountNumber() { return accountNumber; }
-    public String getOwnerName() { return ownerName; }
-    public double getBalance() { return balance; }
-    public double getFirstLodgement() { return firstLodgement; }
-    public double getSecondLodgement() { return secondLodgement; }
+    public String getAccountNumber() {
+        return accountNumber;
+    }
+
+    public String getOwnerName() {
+        return ownerName;
+    }
+
+    public String getIban() {
+        return iban;
+    }
+
+    public String getSortCode() {
+        return sortCode;
+    }
+
+    public String getAddress() {
+        return address;
+    }
+
+    public double getAmountOwed() {
+        return amountOwed;
+    }
 }

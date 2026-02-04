@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 import models.Account;
 
 @RestController
-//@CrossOrigin(origins = "*", allowedHeaders = "*")
+// @CrossOrigin(origins = "*", allowedHeaders = "*")
 @CrossOrigin(origins = "http://localhost:4200") // Only allow this frontend 4200 for Angular.
 public class HelloController {
 
@@ -21,8 +21,8 @@ public class HelloController {
 
     @GetMapping("/accounts/{id}")
     public Account getAccount(@PathVariable String id) {
-    // In a real app, you'd get this from a database. 
-    // For now, we'll just return a hardcoded object.
-    return new Account(id, "John Doe", 1500.75  , 500.00, 300.00);
+        // In a real app, you'd get this from a database.
+        // For now, we'll just return a hardcoded object.
+        return new Account(id, "John Doe", "IBAN-123", "sort-123", "123 fake street", 123.123);
     }
 }
